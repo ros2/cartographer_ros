@@ -16,14 +16,14 @@
 Cartographer ROS Integration
 ============================
 
-|build| |docs| |license|
+|license|
 
 Purpose
 =======
 
 `Cartographer`_ is a system that provides real-time simultaneous localization
 and mapping (`SLAM`_) in 2D and 3D across multiple platforms and sensor
-configurations. This project provides Cartographer's ROS integration.
+configurations. This project provides Cartographer's ROS 2 integration.
 
 .. _Cartographer: https://github.com/cartographer-project/cartographer
 .. _SLAM: https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping
@@ -31,30 +31,27 @@ configurations. This project provides Cartographer's ROS integration.
 Getting started
 ===============
 
-* Learn to use Cartographer with ROS at `our Read the Docs site`_.
-* You can ask a question by `creating an issue`_.
+* Find package information for your ROS 2 distribution on `ROS Index`_.
+* See the ROS 2 launch examples for the `2D backpack demo`_ and
+  `3D backpack demo`_.
+* Report issues with this integration in the `ROS 2 issue tracker`_.
 
-.. _our Read the Docs site: https://google-cartographer-ros.readthedocs.io
-.. _creating an issue: https://github.com/cartographer-project/cartographer_ros/issues/new?labels=question
+The `Cartographer ROS 1 documentation`_ covers the original ROS 1 integration.
+
+.. _ROS Index: https://index.ros.org/p/cartographer_ros/
+.. _2D backpack demo: https://github.com/ros2/cartographer_ros/blob/ros2/cartographer_ros/launch/demo_backpack_2d.launch.py
+.. _3D backpack demo: https://github.com/ros2/cartographer_ros/blob/ros2/cartographer_ros/launch/demo_backpack_3d.launch.py
+.. _ROS 2 issue tracker: https://github.com/ros2/cartographer_ros/issues
+.. _Cartographer ROS 1 documentation: https://google-cartographer-ros.readthedocs.io/en/latest/
 
 Contributing
 ============
 
-You can find information about contributing to Cartographer's ROS integration
-at `our Contribution page`_.
+See the `contribution guide`_ for this ROS 2 integration.
 
-.. _our Contribution page: https://github.com/cartographer-project/cartographer_ros/blob/master/CONTRIBUTING.md
+.. _contribution guide: https://github.com/ros2/cartographer_ros/blob/ros2/CONTRIBUTING.md
 
-.. |build| image:: https://travis-ci.org/cartographer-project/cartographer_ros.svg?branch=master
-    :alt: Build Status
-    :scale: 100%
-    :target: https://travis-ci.org/cartographer-project/cartographer_ros
-.. |docs| image:: https://readthedocs.org/projects/google-cartographer-ros/badge/?version=latest
-    :alt: Documentation Status
-    :scale: 100%
-    :target: https://google-cartographer-ros.readthedocs.io/en/latest/?badge=latest
 .. |license| image:: https://img.shields.io/badge/License-Apache%202.0-blue.svg
      :alt: Apache 2 license.
-     :scale: 100%
-     :target: https://github.com/cartographer-project/cartographer_ros/blob/master/LICENSE
+     :target: https://github.com/ros2/cartographer_ros/blob/ros2/LICENSE
 
